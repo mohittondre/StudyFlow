@@ -13,6 +13,8 @@ npm run build      # production build in dist/
 npm run preview    # serve the production build
 ```
 
+live preview: https://studyflow-nine-zeta.vercel.app/
+
 Requires Node 18+.
 
 ## Features
